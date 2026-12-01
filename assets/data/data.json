@@ -59,7 +59,7 @@
             "icon": "shopping-cart",
             "title": "E-commerce API",
             "subtitle": "Proyecto principal · Tienda en línea desplegada en producción",
-            "description": "Backend de una tienda en línea con FastAPI: autenticación JWT, catálogo de categorías y productos, carrito, órdenes, panel de administración y subida de imágenes a Cloudinary. Migraciones con Alembic, tests con pytest y frontend en React + Vite. Desplegado en FastAPI Cloud con dominio propio (raudev-h.pro).",
+            "description": "Backend de una tienda en línea con FastAPI: autenticación JWT, catálogo de categorías y productos, carrito, órdenes, panel de administración y subida de imágenes a Cloudinary. Migraciones con Alembic, tests con pytest y frontend en React + Vite. En producción: la tienda en shop.raudev-h.pro y la API desplegada en FastAPI Cloud con dominio propio y documentación interactiva.",
             "technologies": [
                 {"icon": "devicon-python-plain", "name": "Python"},
                 {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
