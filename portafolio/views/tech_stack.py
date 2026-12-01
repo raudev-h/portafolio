@@ -1,7 +1,7 @@
 import reflex as rx
 from portafolio.components.heading import heading
 from portafolio.data import Technology
-from portafolio.styles.styles import EmSize, Size
+from portafolio.styles.styles import REVEAL, EmSize, Size
 
 
 def tech_stack(title: str, technologies: list[Technology]) -> rx.Component:
@@ -26,5 +26,6 @@ def tech_stack(title: str, technologies: list[Technology]) -> rx.Component:
             ),
             spacing=Size.DEFAULT.value
         ),
-        width="100%"
+        width="100%",
+        class_name=REVEAL
     )

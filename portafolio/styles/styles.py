@@ -20,8 +20,12 @@ class Size(Enum):
 
 
 STYLESHEETS = [
-    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css",
+    "/scroll-reveal.css"
 ]
+
+# Clase CSS para la aparición suave al hacer scroll (definida en assets/scroll-reveal.css).
+REVEAL = "reveal"
 
 BASE_STYLE = {
     rx.button: {

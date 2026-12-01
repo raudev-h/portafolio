@@ -1,7 +1,7 @@
 import reflex as rx
 from portafolio.components.media import media
 from portafolio.data import Media
-from portafolio.styles.styles import Size
+from portafolio.styles.styles import REVEAL, Size
 
 
 def footer(name: str, data: Media) -> rx.Component:
@@ -11,5 +11,6 @@ def footer(name: str, data: Media) -> rx.Component:
             media(data),
             spacing=Size.SMALL.value
         ),
-        width="100%"
+        width="100%",
+        class_name=REVEAL
     )

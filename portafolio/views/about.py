@@ -1,5 +1,6 @@
 import reflex as rx
 from portafolio.components.heading import heading
+from portafolio.styles.styles import REVEAL
 
 
 def about(description: str) -> rx.Component:
@@ -8,5 +9,6 @@ def about(description: str) -> rx.Component:
             heading("Sobre mí"),
             rx.text(description)
         ),
-        width="100%"
+        width="100%",
+        class_name=REVEAL
     )

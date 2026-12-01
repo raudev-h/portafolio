@@ -2,7 +2,7 @@ import reflex as rx
 from portafolio.components.card_detail import card_detail
 from portafolio.components.heading import heading
 from portafolio.data import Extra
-from portafolio.styles.styles import Size
+from portafolio.styles.styles import REVEAL, Size
 
 
 def extra(extras: list[Extra]) -> rx.Component:
@@ -33,5 +33,6 @@ def extra(extras: list[Extra]) -> rx.Component:
             spacing=Size.DEFAULT.value,
             width="100%"
         ),
-        width="100%"
+        width="100%",
+        class_name=REVEAL
     )
