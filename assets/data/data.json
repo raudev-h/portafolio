@@ -16,7 +16,7 @@
         "github": "https://github.com/raudev-h",
         "linkedin": "https://www.linkedin.com/in/raul-hechavarria-mantilla-133325453/"
     },
-    "about": "Desarrollador backend enfocado en Python y FastAPI, con interés en el desarrollo de software y en la IA aplicada a él. Estudio Ingeniería Informática en la CUJAE y, desde 2025, soy Alumno Ayudante de Introducción a la Programación. Gran parte de lo que sé lo he aprendido por mi cuenta, más allá de la universidad: diseñando APIs REST, escribiendo tests, desplegando proyectos en producción y trabajando con Claude Code, agentes, MCP y spec-driven development. Idiomas: español nativo e inglés B2.",
+    "about": "Desarrollador backend enfocado en Python y FastAPI, con interés en el desarrollo de software y en la IA aplicada a él. Estudio Ingeniería Informática en la CUJAE y, desde 2025, soy Alumno Ayudante de Introducción a la Programación. Gran parte de lo que sé lo he aprendido por mi cuenta, más allá de la universidad: diseñando APIs REST, escribiendo tests, desplegando proyectos en producción y trabajando con Claude Code, agentes, MCP y spec-driven development. Idiomas: español nativo e inglés B1.",
     "technologies": [
         {"icon": "devicon-python-plain", "name": "Python"},
         {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
@@ -95,6 +95,7 @@
             "technologies": [
                 {"icon": "devicon-java-plain", "name": "Java"},
                 {"icon": "devicon-devicon-plain", "name": "JavaFX"},
+                {"icon": "devicon-devicon-plain", "name": "FXGL"},
                 {"icon": "devicon-junit-plain", "name": "JUnit 5"},
                 {"icon": "devicon-git-plain", "name": "Git"}
             ],
