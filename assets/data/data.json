@@ -1,9 +1,8 @@
 {
     "_todo": [
-        "TODO: rellena 'url' con la URL pública del portafolio cuando esté desplegado (se usa en og:url y para que og:image sea absoluta). Pon la misma URL en deploy_url de rxconfig.py para el sitemap.",
         "TODO: añade el proyecto 'API de seguimiento de hábitos' cuando el repo esté publicado en GitHub."
     ],
-    "url": "",
+    "url": "https://www.raudev-h.pro",
     "title": "Raúl Hechavarría | Desarrollador Backend Python / FastAPI",
     "description": "Portafolio de Raúl Alberto Hechavarría Mantilla, desarrollador backend junior con Python y FastAPI. Estudiante de Ingeniería Informática en la CUJAE (La Habana, Cuba).",
     "image": "/og-image.jpg",
