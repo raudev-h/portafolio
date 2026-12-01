@@ -66,7 +66,7 @@ app = rx.App(
     ],
     theme=rx.theme(
         appearance="dark",
-        accent_color="grass",
+        accent_color="blue",
         radius="full"
     )
 )
