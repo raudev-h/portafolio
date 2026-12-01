@@ -1,0 +1,147 @@
+{
+    "_todo": [
+        "TODO: rellena 'url' con la URL pública del portafolio cuando esté desplegado (se usa en og:url y para que og:image sea absoluta). Pon la misma URL en deploy_url de rxconfig.py para el sitemap.",
+        "TODO: añade el proyecto 'API de seguimiento de hábitos' cuando el repo esté publicado en GitHub."
+    ],
+    "url": "",
+    "title": "Raúl Hechavarría | Desarrollador Backend Python / FastAPI",
+    "description": "Portafolio de Raúl Alberto Hechavarría Mantilla, desarrollador backend junior con Python y FastAPI. Estudiante de Ingeniería Informática en la CUJAE (La Habana, Cuba).",
+    "image": "/og-image.jpg",
+    "avatar": "/avatar.jpg",
+    "name": "Raúl Alberto Hechavarría Mantilla",
+    "skill": "Desarrollador Backend Junior (Python / FastAPI)",
+    "location": "La Habana, Cuba",
+    "media": {
+        "email": "raulalbertohechavarria@gmail.com",
+        "cv": "/data/cv.pdf",
+        "github": "https://github.com/raudev-h",
+        "linkedin": "https://www.linkedin.com/in/raul-hechavarria-mantilla-133325453/"
+    },
+    "about": "Desarrollador backend enfocado en Python y FastAPI, con interés en el desarrollo de software y en la IA aplicada a él. Estudio Ingeniería Informática en la CUJAE y, desde 2025, soy Alumno Ayudante de Introducción a la Programación. Gran parte de lo que sé lo he aprendido por mi cuenta, más allá de la universidad: diseñando APIs REST, escribiendo tests, desplegando proyectos en producción y trabajando con Claude Code, agentes, MCP y spec-driven development. Idiomas: español nativo e inglés B2.",
+    "technologies": [
+        {"icon": "devicon-python-plain", "name": "Python"},
+        {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
+        {"icon": "devicon-postgresql-plain", "name": "PostgreSQL"},
+        {"icon": "devicon-sqlalchemy-plain", "name": "SQLAlchemy"},
+        {"icon": "devicon-devicon-plain", "name": "Alembic"},
+        {"icon": "devicon-pytest-plain", "name": "pytest"},
+        {"icon": "devicon-docker-plain", "name": "Docker"},
+        {"icon": "devicon-gitlab-plain", "name": "CI/CD con GitLab"},
+        {"icon": "devicon-c-original", "name": "C"},
+        {"icon": "devicon-java-plain", "name": "Java"},
+        {"icon": "devicon-git-plain", "name": "Git"},
+        {"icon": "devicon-github-original", "name": "GitHub"},
+        {"icon": "devicon-bash-plain", "name": "Bash"},
+        {"icon": "devicon-javascript-plain", "name": "JavaScript (básico)"},
+        {"icon": "devicon-claude-plain", "name": "Claude Code"},
+        {"icon": "devicon-devicon-plain", "name": "Agentes y MCP"},
+        {"icon": "devicon-devicon-plain", "name": "Spec-driven development"}
+    ],
+    "learning": [
+        {"icon": "devicon-html5-plain", "name": "HTML"},
+        {"icon": "devicon-css3-plain", "name": "CSS"},
+        {"icon": "devicon-react-original", "name": "Frontend con React"}
+    ],
+    "experience": [
+        {
+            "icon": "presentation",
+            "title": "Universidad Tecnológica de La Habana (CUJAE)",
+            "subtitle": "Alumno Ayudante · Introducción a la Programación",
+            "description": "Tutorizo a estudiantes de primer año en programación en C: estructuras de control, funciones, arreglos y punteros. Apoyo al profesor preparando ejercicios y resolviendo dudas.",
+            "date": "2025 - Actualidad",
+            "technologies": [
+                {"icon": "devicon-c-original", "name": "C"}
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "icon": "shopping-cart",
+            "title": "E-commerce API",
+            "subtitle": "Proyecto principal · Tienda en línea desplegada en producción",
+            "description": "Backend de una tienda en línea con FastAPI: autenticación JWT, catálogo de categorías y productos, carrito, órdenes, panel de administración y subida de imágenes a Cloudinary. Migraciones con Alembic, tests con pytest y frontend en React + Vite. Desplegado en FastAPI Cloud con dominio propio (raudev-h.pro).",
+            "technologies": [
+                {"icon": "devicon-python-plain", "name": "Python"},
+                {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
+                {"icon": "devicon-postgresql-plain", "name": "PostgreSQL"},
+                {"icon": "devicon-sqlalchemy-plain", "name": "SQLAlchemy"},
+                {"icon": "devicon-devicon-plain", "name": "Alembic"},
+                {"icon": "devicon-pytest-plain", "name": "pytest"},
+                {"icon": "devicon-react-original", "name": "React"}
+            ],
+            "image": "/project_ecommerce.jpg",
+            "url": "https://shop.raudev-h.pro/",
+            "github": "https://github.com/raudev-h/E-commerce-API"
+        },
+        {
+            "icon": "notebook-pen",
+            "title": "API de Notas",
+            "subtitle": "API REST multiusuario con autenticación JWT",
+            "description": "CRUD de notas por usuario con FastAPI asíncrono, SQLAlchemy 2 y PostgreSQL. Arquitectura en capas (routers, servicios y repositorios), migraciones con Alembic y tests unitarios, de integración y de seguridad, incluido uno que comprueba que el login no revela por tiempo de respuesta si un email existe. Incluye un frontend sencillo en HTML, CSS y JavaScript servido por la propia API.",
+            "technologies": [
+                {"icon": "devicon-python-plain", "name": "Python"},
+                {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
+                {"icon": "devicon-postgresql-plain", "name": "PostgreSQL"},
+                {"icon": "devicon-sqlalchemy-plain", "name": "SQLAlchemy"},
+                {"icon": "devicon-devicon-plain", "name": "Alembic"},
+                {"icon": "devicon-pytest-plain", "name": "pytest"}
+            ],
+            "github": "https://github.com/raudev-h/API-Notes"
+        },
+        {
+            "icon": "swords",
+            "title": "Graph Dominion",
+            "subtitle": "Juego de estrategia en tiempo real · Proyecto en equipo",
+            "description": "Proyecto final de Estructura de Datos desarrollado por un equipo de 5 personas, con el mapa de territorios modelado como un grafo. Implementé el modelo de economía y construcción (ayuntamiento, casas, bases militares, recursos y entrenamiento de unidades), escribí sus tests con JUnit 5 y diseñé el diagrama de clases. Trabajamos con ramas de funcionalidad y pull requests sobre develop; soy autor de más de 50 commits.",
+            "technologies": [
+                {"icon": "devicon-java-plain", "name": "Java"},
+                {"icon": "devicon-devicon-plain", "name": "JavaFX"},
+                {"icon": "devicon-junit-plain", "name": "JUnit 5"},
+                {"icon": "devicon-git-plain", "name": "Git"}
+            ],
+            "github": "https://github.com/raudev-h/Data-Structure-The-Game/tree/develop"
+        },
+        {
+            "icon": "library",
+            "title": "Sistema de gestión de biblioteca",
+            "subtitle": "API REST con FastAPI e interfaz web en React",
+            "description": "Gestión de usuarios, libros, autores y préstamos con reglas de negocio: límite de préstamos por usuario, control de disponibilidad y borrado lógico. Validación con Pydantic v2, tests de integración con pytest y httpx, y una SPA en React + Vite. Proyecto educativo con persistencia en memoria.",
+            "technologies": [
+                {"icon": "devicon-python-plain", "name": "Python"},
+                {"icon": "devicon-fastapi-plain", "name": "FastAPI"},
+                {"icon": "devicon-pytest-plain", "name": "pytest"},
+                {"icon": "devicon-react-original", "name": "React"},
+                {"icon": "devicon-javascript-plain", "name": "JavaScript"}
+            ],
+            "github": "https://github.com/raudev-h/Library-System"
+        },
+        {
+            "icon": "link",
+            "title": "Links Website",
+            "subtitle": "Página de enlaces personal estilo Linktree",
+            "description": "Web personal responsive con tema oscuro construida solo con Python usando Reflex, organizada en componentes, vistas y estilos reutilizables.",
+            "technologies": [
+                {"icon": "devicon-python-plain", "name": "Python"},
+                {"icon": "devicon-devicon-plain", "name": "Reflex"}
+            ],
+            "github": "https://github.com/raudev-h/links-website"
+        }
+    ],
+    "training": [
+        {
+            "icon": "graduation-cap",
+            "title": "Universidad Tecnológica de La Habana (CUJAE)",
+            "subtitle": "Ingeniería Informática",
+            "description": "Grado universitario en curso en La Habana, Cuba.",
+            "date": "2024 - 2028"
+        }
+    ],
+    "extras": [
+        {
+            "image": "/extra_ia.jpg",
+            "title": "Desarrollo con IA: de 0 a Producción",
+            "description": "Curso de MoureDev en BIG school (6 h, marzo de 2026): editores con IA, agentes, MCP, skills, workflows, CI/CD y seguridad. Pulsa para ver el certificado.",
+            "url": "/data/certificado-desarrollo-ia.pdf"
+        }
+    ]
+}

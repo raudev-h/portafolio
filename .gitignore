@@ -1,0 +1,8 @@
+*.db
+*.py[cod]
+.venv
+.web
+__pycache__/
+public/
+frontend.zip
+backend.zip
